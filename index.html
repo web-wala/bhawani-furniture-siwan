@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhawani Furniture — Sofa, Bed, Almirah &amp; Dining Table, Siwan</title>
+<meta name="description" content="Bhawani Furniture, Siwan — sofa, bed, almirah, dining table aur chairs. Near S.K.G. Sugar Mill, Chhapra – Siwan Road. Photo dekh kar WhatsApp par order karein. Open 9 AM – 7 PM, every day.">
+<style>
+  :root{--walnut:#2e2118;--walnut-2:#4a3423;--amber:#b4762e;--amber-light:#d9a45b;--cream:#faf5ec;--sand:#f1e7d3;--ink:#2b2118;--muted:#7a6a58;--line:#e5d9c3;--green:#1d6b1d;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+  h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+  a{color:inherit}
+  .topbar{background:var(--walnut);color:var(--amber-light);text-align:center;padding:9px 14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+  header{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.97);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--line)}
+  .logo{font-family:Georgia,serif;font-size:24px;font-weight:bold;letter-spacing:.04em;color:var(--walnut)}
+  .logo span{color:var(--amber)}
+  .logo small{display:block;font-family:'Segoe UI',sans-serif;font-size:11px;letter-spacing:.3em;color:var(--muted);font-weight:normal}
+  nav a{color:var(--walnut-2);text-decoration:none;margin:0 13px;font-size:15px;font-weight:600}
+  nav a:hover{color:var(--amber)}
+  .cart-btn{background:var(--walnut);color:#fff;border:none;padding:11px 20px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:15px;font-family:inherit}
+  .cart-btn:hover{background:var(--amber)}
+  /* Split asymmetric hero — Pinterest editorial style */
+  .hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:560px}
+  .hero-copy{background:var(--cream);padding:64px 48px;display:flex;flex-direction:column;justify-content:center}
+  .hero-copy .eyebrow{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber);font-weight:bold}
+  .hero-copy h1{font-size:clamp(38px,5vw,58px);line-height:1.08;margin:16px 0 18px;color:var(--walnut)}
+  .hero-copy h1 em{color:var(--amber);font-style:italic}
+  .hero-copy p{font-size:18px;color:var(--muted);max-width:480px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .hero-img{position:relative;overflow:hidden}
+  .hero-img img{width:100%;height:100%;object-fit:cover;display:block;min-height:420px}
+  .hero-img .tag-card{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.94);border-radius:12px;padding:12px 18px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  .hero-img .tag-card b{font-family:Georgia,serif;font-size:18px;color:var(--walnut)}
+  .hero-img .tag-card span{display:block;font-size:13px;color:var(--muted)}
+  .btn{display:inline-block;background:var(--amber);color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:16px;border:none;cursor:pointer;font-family:inherit}
+  .btn:hover{background:#9c6222}
+  .btn.dark{background:var(--walnut)}
+  .btn.dark:hover{background:var(--walnut-2)}
+  .btn.ghost{background:transparent;color:var(--walnut);border:2px solid var(--walnut)}
+  .btn.ghost:hover{background:var(--walnut);color:#fff}
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--walnut);color:#f3e8d5;text-align:center}
+  .trust div{padding:20px 12px;border-right:1px solid #4a3423}
+  .trust div:last-child{border-right:none}
+  .trust b{display:block;font-family:Georgia,serif;font-size:19px;color:var(--amber-light)}
+  .trust span{font-size:14px}
+  section{padding:60px 22px;max-width:1180px;margin:0 auto}
+  h2{font-size:34px;color:var(--walnut);text-align:center}
+  .sub{text-align:center;color:var(--muted);margin:8px auto 30px;max-width:640px;font-size:16px}
+  .rule{width:64px;height:3px;background:var(--amber);margin:12px auto 0}
+  /* Category cards */
+  .cats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .cat-card{position:relative;border-radius:16px;overflow:hidden;cursor:pointer;height:220px;border:none;padding:0;font-family:inherit;text-align:left}
+  .cat-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .cat-card:hover img{transform:scale(1.06)}
+  .cat-card span{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(30,20,12,.85));color:#fff;font-family:Georgia,serif;font-size:19px;font-weight:bold}
+  .cat-card small{display:block;font-family:'Segoe UI',sans-serif;font-size:12px;font-weight:normal;opacity:.9}
+  /* Product grid */
+  .filters{text-align:center;margin-bottom:28px}
+  .filters button{border:1.5px solid var(--amber);background:#fff;color:var(--walnut);padding:9px 22px;margin:4px;border-radius:30px;cursor:pointer;font-size:15px;font-family:inherit;font-weight:600}
+  .filters button.active,.filters button:hover{background:var(--amber);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
+  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 12px rgba(46,33,24,.07);display:flex;flex-direction:column}
+  .card img{width:100%;height:230px;object-fit:cover;display:block}
+  .card-body{padding:16px 18px;display:flex;flex-direction:column;flex:1}
+  .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-weight:bold}
+  .card h3{font-size:21px;margin:6px 0 4px;color:var(--walnut)}
+  .card p.desc{font-size:14px;color:var(--muted);flex:1}
+  .price{font-size:19px;font-weight:bold;margin:12px 0 4px;color:var(--walnut)}
+  .price small{font-size:13px;color:var(--muted);font-weight:normal}
+  .add-btn{background:var(--walnut);color:#fff;border:none;padding:11px;border-radius:10px;cursor:pointer;font-size:15px;font-family:inherit;margin-top:10px;font-weight:600}
+  .add-btn:hover{background:var(--amber)}
+  .note{font-size:13px;color:var(--muted);text-align:center;margin-top:20px}
+  /* Why / room strip */
+  .room-band{background:var(--sand);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr}
+  .room-band img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+  .room-band .txt{padding:44px 40px}
+  .room-band h2{text-align:left;font-size:30px}
+  .room-band ul{list-style:none;margin:18px 0 24px}
+  .room-band li{padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .room-band li::before{content:"✓ ";color:var(--amber);font-weight:bold}
+  /* Visit */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:10px 6px;border-bottom:1px solid var(--line);font-size:16px}
+  .hours tr.today td{font-weight:bold;color:var(--walnut);background:#f6ead2}
+  .open-pill{display:inline-block;padding:7px 18px;border-radius:30px;font-weight:bold;font-size:15px;margin-bottom:14px}
+  .open-pill.open{background:#e2f3e2;color:var(--green)}
+  .open-pill.closed{background:#fbe7e7;color:#9b1c1c}
+  form label{display:block;font-weight:bold;margin:12px 0 4px}
+  form input,form select,form textarea{width:100%;padding:12px;border:1px solid #d8c8a8;border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+  .call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  footer{background:var(--walnut);color:#d8c8a8;padding:36px 20px;text-align:center;font-size:14px}
+  footer a{color:var(--amber-light)}
+  footer b{color:#fff;font-family:Georgia,serif;font-size:17px}
+  .drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100%;background:#fff;box-shadow:-4px 0 24px rgba(0,0,0,.3);z-index:100;transition:right .3s;display:flex;flex-direction:column}
+  .drawer.open{right:0}
+  .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:18px;background:var(--walnut);color:#fff}
+  .drawer-head button{background:none;border:none;color:#fff;font-size:22px;cursor:pointer}
+  .drawer-body{flex:1;overflow-y:auto;padding:16px}
+  .cart-item{display:flex;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}
+  .cart-item img{width:70px;height:70px;object-fit:cover;border-radius:8px}
+  .cart-item h4{font-size:16px;font-family:Georgia,serif;color:var(--walnut)}
+  .qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .qty button{width:28px;height:28px;border:1px solid var(--amber);background:#fff;border-radius:6px;cursor:pointer;font-size:16px}
+  .remove{color:#9b1c1c;background:none;border:none;cursor:pointer;font-size:13px;text-decoration:underline;margin-top:4px}
+  .drawer-foot{padding:18px;border-top:1px solid var(--line)}
+  .drawer-foot .btn{width:100%;text-align:center}
+  .empty{text-align:center;color:var(--muted);padding:30px 0}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--walnut);color:var(--amber-light);padding:12px 22px;border-radius:30px;z-index:200;display:none;font-size:15px}
+  .wa-float{position:fixed;bottom:20px;right:20px;z-index:90;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr}
+    .hero-copy{padding:44px 24px}
+    .hero-img img{min-height:300px}
+    .trust{grid-template-columns:repeat(2,1fr)}
+    .trust div:nth-child(2){border-right:none}
+    .cats{grid-template-columns:repeat(2,1fr)}
+    .room-band{grid-template-columns:1fr}
+    .two-col{grid-template-columns:1fr}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">Sofa • Bed • Almirah • Dining Table • Chairs &nbsp;•&nbsp; Siwan, Bihar</div>
+
+<header>
+  <div class="logo">BHAWANI <span>FURNITURE</span><small>SIWAN • BIHAR</small></div>
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#collection">Collection</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#enquiry">Enquiry</a>
+  </nav>
+  <button class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<div class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">Furniture Store • Siwan</span>
+    <h1>Ghar ko sajayein,<br><em>apni pasand ke</em><br>furniture ke saath</h1>
+    <p>Sofa, bed, almirah, dining table aur chairs — sab kuch ek hi jagah. Photo dekhiye, pasand kijiye, aur seedha WhatsApp par order kijiye.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#collection">Browse Collection ↓</a>
+      <a class="btn ghost" href="https://wa.me/917903237125?text=Namaste%2C%20mujhe%20Bhawani%20Furniture%20ke%20collection%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+    <p style="font-size:13px;margin-top:20px;color:var(--muted)">📍 Near S.K.G. Sugar Mill, Chhapra – Siwan Road, Siwan &nbsp;•&nbsp; Open 9 AM – 7 PM, every day</p>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop" alt="Living room with sofa — sample photo">
+    <div class="tag-card"><b>Living Room Collection</b><span>Sofa sets, chairs &amp; more — sample photo</span></div>
+  </div>
+</div>
+
+<div class="trust">
+  <div><b>Sofa • Bed • Almirah</b><span>Har room ke liye furniture</span></div>
+  <div><b>Photo dekh kar order</b><span>WhatsApp par seedha order</span></div>
+  <div><b>Siwan mein dukaan</b><span>S.K.G. Sugar Mill ke paas</span></div>
+  <div><b>9 AM – 7 PM</b><span>Har din khula rehta hai</span></div>
+</div>
+
+<section id="categories">
+  <h2>Shop by Category</h2>
+  <div class="rule"></div>
+  <p class="sub">Apne ghar ke har kone ke liye — category chuniye aur collection dekhiye.</p>
+  <div class="cats">
+    <button class="cat-card" onclick="filterCat('sofa',null);document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80&auto=format&fit=crop" alt="Sofa — sample photo" loading="lazy"><span>Sofa<small>3-seater, 2-seater &amp; more</small></span></button>
+    <button class="cat-card" onclick="filterCat('bed',null);document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=80&auto=format&fit=crop" alt="Bed — sample photo" loading="lazy"><span>Bed<small>Double bed &amp; bedroom sets</small></span></button>
+    <button class="cat-card" onclick="filterCat('almirah',null);document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=900&q=80&auto=format&fit=crop" alt="Almirah — sample photo" loading="lazy"><span>Almirah<small>Wooden wardrobes</small></span></button>
+    <button class="cat-card" onclick="filterCat('dining',null);document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=900&q=80&auto=format&fit=crop" alt="Dining table — sample photo" loading="lazy"><span>Dining Table<small>4-seater &amp; 6-seater</small></span></button>
+    <button class="cat-card" onclick="filterCat('chairs',null);document.getElementById('collection').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=900&q=80&auto=format&fit=crop" alt="Chairs — sample photo" loading="lazy"><span>Chairs<small>Wooden &amp; dining chairs</small></span></button>
+  </div>
+</section>
+
+<section id="collection">
+  <h2>Our Collection</h2>
+  <div class="rule"></div>
+  <p class="sub">Add items to your cart and order directly on WhatsApp. Har item ka price enquiry par milega — WhatsApp par poochiye.</p>
+  <div class="filters">
+    <button class="active" onclick="filterCat('all',this)">All</button>
+    <button onclick="filterCat('sofa',this)">Sofa</button>
+    <button onclick="filterCat('bed',this)">Bed</button>
+    <button onclick="filterCat('almirah',this)">Almirah</button>
+    <button onclick="filterCat('dining',this)">Dining Table</button>
+    <button onclick="filterCat('chairs',this)">Chairs</button>
+  </div>
+  <div class="grid" id="product-grid"></div>
+  <p class="note">* All photos are sample photos — actual designs in store may vary. Price on Enquiry for every item; final price confirm karein WhatsApp par.</p>
+</section>
+
+<section>
+  <div class="room-band">
+    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&q=80&auto=format&fit=crop" alt="Living room sofa — sample photo" loading="lazy">
+    <div class="txt">
+      <h2>Kyun Bhawani Furniture?</h2>
+      <ul>
+        <li>Sofa, bed, almirah, dining table aur chairs — sab ek hi dukaan par</li>
+        <li>Photo dekh kar WhatsApp par order — ghar baithe enquiry</li>
+        <li>Dukaan par aakar dekh kar, pasand karke lein</li>
+        <li>Siwan mein hi — S.K.G. Sugar Mill ke paas, Chhapra – Siwan Road</li>
+        <li>Har din khula — subah 9 baje se shaam 7 baje tak</li>
+      </ul>
+      <a class="btn dark" href="https://wa.me/917903237125?text=Namaste%2C%20mujhe%20Bhawani%20Furniture%20ke%20collection%20ki%20poori%20list%20chahiye." target="_blank" rel="noopener">Full Collection on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <h2>Visit the Store</h2>
+  <div class="rule"></div>
+  <p class="sub">Dukaan par aaiye — sofa, bed, almirah sab kuch dekh kar pasand karke lein.</p>
+  <div class="two-col">
+    <div>
+      <span class="open-pill" id="open-pill">Checking hours…</span>
+      <table class="hours" id="hours-table"></table>
+      <p style="margin-top:14px"><b>Address:</b> Near S.K.G. Sugar Mill, Chhapra – Siwan Road, Siwan, Bihar</p>
+      <p><b>Phone:</b> <a href="tel:+917903237125">+91 79032 37125</a></p>
+      <div class="call-row">
+        <a class="btn" href="tel:+917903237125">📞 Call the Store</a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bhawani%20Furniture%20Near%20S.K.G.%20Sugar%20Mill%20Chhapra%20Siwan%20Road%20Siwan%20Bihar" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=900&q=80&auto=format&fit=crop" alt="Furniture showroom style living room — sample photo" style="width:100%;border-radius:16px" loading="lazy">
+      <p style="font-size:13px;color:var(--muted);margin-top:6px">Sample photo</p>
+      <p style="margin-top:14px">Subah 9 baje se shaam 7 baje tak, hafte ke saaton din. Dukaan par aakar sofa par baith kar dekhiye, bed aur almirah ki quality khud check kijiye.</p>
+    </div>
+  </div>
+</section>
+
+<section id="enquiry">
+  <h2>Send an Enquiry</h2>
+  <div class="rule"></div>
+  <p class="sub">Fill this in — it opens WhatsApp with your message ready to send to Bhawani Furniture.</p>
+  <form onsubmit="return sendEnquiry(event)" style="max-width:640px;margin:0 auto">
+    <label for="f-name">Your Name</label>
+    <input id="f-name" type="text" required placeholder="e.g. Ramesh Kumar">
+    <label for="f-phone">Your Phone Number</label>
+    <input id="f-phone" type="tel" required placeholder="e.g. 98765 43210">
+    <label for="f-interest">I am interested in</label>
+    <select id="f-interest">
+      <option>Sofa</option>
+      <option>Bed</option>
+      <option>Almirah</option>
+      <option>Dining table</option>
+      <option>Chairs</option>
+      <option>Full home furniture</option>
+      <option>Other / general enquiry</option>
+    </select>
+    <label for="f-msg">Your Message</label>
+    <textarea id="f-msg" rows="4" placeholder="e.g. Mujhe 3-seater sofa ke designs dekhne hain…"></textarea>
+    <button class="btn" type="submit" style="width:100%;margin-top:18px">Send Enquiry on WhatsApp →</button>
+  </form>
+</section>
+
+<footer>
+  <p><b>BHAWANI FURNITURE</b> — Sofa, Bed, Almirah, Dining Table &amp; Chairs, Siwan</p>
+  <p>Near S.K.G. Sugar Mill, Chhapra – Siwan Road, Siwan, Bihar • <a href="tel:+917903237125">+91 79032 37125</a></p>
+  <p style="margin-top:10px">Demo website by Web Wala, Gaya. All photos are sample photos; prices on enquiry. Timings: 9:00 AM – 7:00 PM, every day.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/917903237125?text=Namaste%2C%20mujhe%20Bhawani%20Furniture%20se%20baat%20karni%20hai." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<div class="drawer" id="cart-drawer">
+  <div class="drawer-head"><h3 style="font-size:20px">Your Cart</h3><button onclick="closeCart()" aria-label="Close cart">✕</button></div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <p style="font-size:16px;margin-bottom:12px"><b>Total: Price on Enquiry</b><br><span style="font-size:13px;color:var(--muted)">Final price WhatsApp par confirm hoga.</span></p>
+    <a class="btn" id="wa-order-btn" href="#" target="_blank" rel="noopener">Order on WhatsApp →</a>
+    <button class="add-btn" style="width:100%;margin-top:10px" onclick="clearCart()">Clear Cart</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+var PRODUCTS = [
+  {id:1, cat:'sofa', name:'3-Seater Sofa Set', desc:'Comfortable 3-seater sofa — living room ke liye perfect. Fabric aur design dukaan par dekhein.', img:'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80&auto=format&fit=crop'},
+  {id:2, cat:'sofa', name:'2-Seater Fabric Sofa', desc:'Compact 2-seater fabric sofa — chhote living room ya bedroom ke liye.', img:'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=900&q=80&auto=format&fit=crop'},
+  {id:3, cat:'sofa', name:'Wooden Sofa Set', desc:'Classic wooden sofa set — mazboot lakdi, long-lasting design.', img:'https://images.unsplash.com/photo-1617104678098-de229db51175?w=900&q=80&auto=format&fit=crop'},
+  {id:4, cat:'sofa', name:'Armchair — Single Seater', desc:'Aaramdayak single-seater armchair — reading corner ya living room ke liye.', img:'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900&q=80&auto=format&fit=crop'},
+  {id:5, cat:'bed', name:'Double Bed (Wooden)', desc:'Mazboot wooden double bed — bedroom ka main piece, alag sizes mein.', img:'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900&q=80&auto=format&fit=crop'},
+  {id:6, cat:'bed', name:'Bedroom Set', desc:'Bed, side table aur matching furniture — poora bedroom set ek saath.', img:'https://images.unsplash.com/photo-1567016432779-094069958ea5?w=900&q=80&auto=format&fit=crop'},
+  {id:7, cat:'bed', name:'Bed with Storage', desc:'Storage wala bed — extra samaan ke liye jagah, bedroom neat rahe.', img:'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=900&q=80&auto=format&fit=crop'},
+  {id:8, cat:'almirah', name:'Wooden Almirah (Wardrobe)', desc:'Spacious wooden almirah — kapdon aur samaan ke liye kaafi jagah.', img:'https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=900&q=80&auto=format&fit=crop'},
+  {id:9, cat:'almirah', name:'Sliding Door Almirah', desc:'Sliding door almirah — modern look, kam jagah mein fit.', img:'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=900&q=80&auto=format&fit=crop'},
+  {id:10, cat:'dining', name:'Dining Table (4-Seater)', desc:'4-seater dining table — family dinners ke liye perfect size.', img:'https://images.unsplash.com/photo-1617806118233-18e1de247200?w=900&q=80&auto=format&fit=crop'},
+  {id:11, cat:'dining', name:'Dining Table (6-Seater)', desc:'6-seater dining table — badi family ya guests ke liye.', img:'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=900&q=80&auto=format&fit=crop'},
+  {id:12, cat:'chairs', name:'Wooden Chair', desc:'Mazboot wooden chair — dining ya study ke liye.', img:'https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=900&q=80&auto=format&fit=crop'},
+  {id:13, cat:'chairs', name:'Dining Chair', desc:'Comfortable dining chair — dining table ke saath matching set.', img:'https://images.unsplash.com/photo-1519947486511-46149fa0a254?w=900&q=80&auto=format&fit=crop'}
+];
+var HOURS = [
+  {day:'Sunday', open:540, close:1140},
+  {day:'Monday', open:540, close:1140},
+  {day:'Tuesday', open:540, close:1140},
+  {day:'Wednesday', open:540, close:1140},
+  {day:'Thursday', open:540, close:1140},
+  {day:'Friday', open:540, close:1140},
+  {day:'Saturday', open:540, close:1140}
+];
+var cart = [];
+function findProduct(id){ for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===id) return PRODUCTS[i]; } return null; }
+function cartCount(){ var c=0; for(var i=0;i<cart.length;i++){ c+=cart[i].qty; } return c; }
+function addToCart(id){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart[i].qty++; renderCart(); return; } } cart.push({id:id, qty:1}); renderCart(); }
+function changeQty(id, d){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart[i].qty+=d; if(cart[i].qty<=0){ cart.splice(i,1); } renderCart(); return; } } }
+function removeItem(id){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart.splice(i,1); renderCart(); return; } } }
+function clearCart(){ cart=[]; renderCart(); }
+function catLabel(cat){ return cat==='sofa'?'Sofa':(cat==='bed'?'Bed':(cat==='almirah'?'Almirah':(cat==='dining'?'Dining Table':'Chairs'))); }
+function waOrderText(){
+  var lines=['Namaste, main Bhawani Furniture se order karna chahta/chahti hoon:',''];
+  for(var i=0;i<cart.length;i++){ var p=findProduct(cart[i].id); if(p) lines.push('• '+p.name+' x '+cart[i].qty); }
+  lines.push('','Kripya har item ka price aur availability confirm karein.');
+  return lines.join('\n');
+}
+function renderProducts(filter){
+  var grid=document.getElementById('product-grid'); if(!grid) return;
+  var html='';
+  for(var i=0;i<PRODUCTS.length;i++){
+    var p=PRODUCTS[i];
+    if(filter && filter!=='all' && p.cat!==filter) continue;
+    html+='<div class="card"><img src="'+p.img+'" alt="'+p.name+' — sample photo" loading="lazy">'
+      +'<div class="card-body"><span class="tag">'+catLabel(p.cat)+' • Sample photo</span>'
+      +'<h3>'+p.name+'</h3><p class="desc">'+p.desc+'</p>'
+      +'<div class="price">Price on Enquiry</div>'
+      +'<button class="add-btn" onclick="addToCart('+p.id+');showToast(\'Added to cart\')">Add to Cart</button></div></div>';
+  }
+  grid.innerHTML=html;
+}
+function filterCat(cat, btn){
+  var btns=document.querySelectorAll('.filters button');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.remove('active'); }
+  if(btn){ btn.classList.add('active'); }
+  else {
+    for(var j=0;j<btns.length;j++){ if(btns[j].getAttribute('onclick') && btns[j].getAttribute('onclick').indexOf("'"+cat+"'")!==-1){ btns[j].classList.add('active'); } }
+  }
+  renderProducts(cat);
+}
+function renderCart(){
+  var cc=document.getElementById('cart-count'); if(cc) cc.textContent=cartCount();
+  var box=document.getElementById('cart-items'); if(!box) return;
+  if(cart.length===0){
+    box.innerHTML='<p class="empty">Your cart is empty.<br>Add items from the collection to order on WhatsApp.</p>';
+  } else {
+    var html='';
+    for(var i=0;i<cart.length;i++){
+      var p=findProduct(cart[i].id); if(!p) continue;
+      html+='<div class="cart-item"><img src="'+p.img+'" alt="'+p.name+'">'
+        +'<div style="flex:1"><h4>'+p.name+'</h4><div style="font-size:13px;color:var(--muted)">Price on Enquiry</div>'
+        +'<div class="qty"><button onclick="changeQty('+p.id+',-1)">−</button><span>'+cart[i].qty+'</span><button onclick="changeQty('+p.id+',1)">+</button></div>'
+        +'<button class="remove" onclick="removeItem('+p.id+')">Remove</button></div></div>';
+    }
+    box.innerHTML=html;
+  }
+  var wa=document.getElementById('wa-order-btn');
+  if(wa){
+    if(cart.length===0){ wa.href='#'; wa.onclick=function(e){ e.preventDefault(); showToast('Cart is empty — add an item first'); return false; }; }
+    else { wa.href='https://wa.me/917903237125?text='+encodeURIComponent(waOrderText()); wa.onclick=null; }
+  }
+}
+function openCart(){ document.getElementById('cart-drawer').classList.add('open'); }
+function closeCart(){ document.getElementById('cart-drawer').classList.remove('open'); }
+function showToast(msg){ var t=document.getElementById('toast'); if(!t) return; t.textContent=msg; t.style.display='block'; setTimeout(function(){ t.style.display='none'; },1800); }
+function sendEnquiry(e){
+  e.preventDefault();
+  var name=document.getElementById('f-name').value.trim();
+  var phone=document.getElementById('f-phone').value.trim();
+  var interest=document.getElementById('f-interest').value;
+  var msg=document.getElementById('f-msg').value.trim();
+  var text='Namaste, main '+name+' hoon ('+phone+').\nInterest: '+interest+'\n'+(msg?('Message: '+msg):'');
+  window.open('https://wa.me/917903237125?text='+encodeURIComponent(text),'_blank');
+  return false;
+}
+function fmtTime(mins){ var h=Math.floor(mins/60); var m=mins%60; var ap=h>=12?'PM':'AM'; var hh=h%12; if(hh===0) hh=12; return hh+':'+(m<10?'0':'')+m+' '+ap; }
+function renderHours(){
+  var tbl=document.getElementById('hours-table'); if(!tbl) return;
+  var today=new Date().getDay();
+  var now=new Date(); var mins=now.getHours()*60+now.getMinutes();
+  var html='';
+  for(var i=0;i<HOURS.length;i++){
+    var idx=(i+1)%7;
+    var h=HOURS[i];
+    html+='<tr'+(idx===today?' class="today"':'')+'><td>'+HOURS[i].day+(idx===today?' (Today)':'')+'</td><td>'+fmtTime(h.open)+' – '+fmtTime(h.close)+'</td></tr>';
+  }
+  tbl.innerHTML=html;
+  var pill=document.getElementById('open-pill');
+  if(pill){
+    var h=HOURS[(today+6)%7];
+    var open=mins>=h.open && mins<h.close;
+    pill.textContent=open?'● Open Now — closes 7:00 PM':'● Closed Now — opens 9:00 AM';
+    pill.className='open-pill '+(open?'open':'closed');
+  }
+}
+renderProducts('all');
+renderCart();
+renderHours();
+</script>
+</body>
+</html>
